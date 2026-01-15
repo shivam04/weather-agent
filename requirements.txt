@@ -1,0 +1,7 @@
+bedrock-agentcore
+aws-opentelemetry-distro
+langchain
+langchain_aws
+langgraph
+requests
+python-dotenv
